@@ -79,3 +79,7 @@ Signing, Google can reset a lost upload key, but it takes a support request.)
 
 See `store/play-listing.md` for listing text, the data safety answers, the
 content-rating answers and the release checklist.
+
+## License status
+
+This repository does not currently grant an open-source license. The Rust engine manifest declares `license = "UNLICENSED"`. Public repository visibility does not itself grant permission to reuse or redistribute the source. A license should be selected deliberately before accepting outside contributions or publishing reusable packages.
